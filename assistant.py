@@ -91,7 +91,7 @@ class LocalDocAssistant:
         }
 
 if __name__ == "__main__":
-    bot = LocalDocAssistant("document.pdf", model_name="qwen2.5:3b", chunk_size=600)
+    bot = LocalDocAssistant("aicte_aids_curriculum.pdf", model_name="qwen2.5:3b", chunk_size=600)
     bot.load_and_chunk()
     print("\nLocal On-Device Assistant Ready! Type 'exit' to quit.\n")
     while True:
