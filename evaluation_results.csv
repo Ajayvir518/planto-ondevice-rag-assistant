@@ -1,0 +1,125 @@
+Config,ID,Category,Question,Expected_Answer,Model_Answer,Cited_Pages,Latency_Sec,Python_RAM_MB,Correct,Hallucinated
+"Baseline (chunk=350, standard)",Q1,Easy,How many total cumulative credits are proposed for the four-year B.Tech/B.E. program in CSE (AI&DS)?,163 credits (Page 5 / Page 15),"According to the provided context on page 15, the total number of credits proposed for the four-year B. Tech/B.E. in Computer Science and Engineering (Artificial Intelligence and Data Science (AIDS)) is 163.","[15, 15, 17]",107.9,674.4,1,0
+"Baseline (chunk=350, standard)",Q2,Easy,Who was the Chairman of AICTE who wrote the Message for this model curriculum?,Prof. Anil D. Sahasrabudhe (Page 5),"Based on the information provided in the context, Prof. Uday B. Desai was the Director of IIT Hyderabad and a member of the Committee for Model Curriculum. However, the Chairman of AICTE is not mentioned in the given context. The Chairman's name is not provided in the given pages. Therefore, I cannot determine who the Chairman of AICTE was who wrote the Message for this model curriculum.","[148, 9, 150]",2.54,674.7,0,0
+"Baseline (chunk=350, standard)",Q3,Easy,Which two directors formed the Committee for Model Curriculum for AI&DS?,Prof. Rajat Moona (IIT Bhilai) and Prof. Uday B. Desai (IIT Hyderabad) (Page 9),"The two directors who formed the Committee for Model Curriculum for AI&DS are Prof. Rajat Moona and Prof. Uday B. Desai, as mentioned on page 9 of the provided context.","[9, 127, 148]",1.46,607.0,1,0
+"Baseline (chunk=350, standard)",Q4,Easy,How many credits are assigned to 2 hours of Practical (P) per week?,1 Credit (Page 15),"According to the information provided in the context, 2 hours of Practical (P) per week is assigned 1 Credit. This can be found in the initial part of the context, specifically on page 15.","[15, 19, 79]",1.85,606.5,1,0
+"Baseline (chunk=350, standard)",Q5,Easy,What is the duration of the mandatory Student Induction Program (SIP) at the start of the first year?,Three weeks (Page 5 / Page 20),"The duration of the mandatory Student Induction Program (SIP) at the start of the first year is three weeks, as stated in the context provided on page 20.","[147, 20, 20]",1.37,606.6,1,0
+"Baseline (chunk=350, standard)",Q6,Easy,What are the Course Code and Credits for the Machine Learning course in Semester IV?,"PC208, 3 Credits (Page 18 / Page 26)","Based on the provided context, there is no mention of a course titled ""Machine Learning"" in any of the electives listed. The context only provides information about Open Elective courses and their details. Therefore, it is not possible to answer the question about the Machine Learning course in Semester IV.","[19, 106, 121]",2.05,606.6,0,0
+"Baseline (chunk=350, standard)",Q7,Easy,"In the suggestive grading scale, what grade is assigned for a mark range of 91-100?",AA/A+ (Page 21),"According to the grading scale provided on Page 21, a mark range of 91-100 is assigned the grade AA/A+.","[21, 72, 21]",1.36,606.6,1,0
+"Baseline (chunk=350, standard)",Q8,Easy,What is the internal vs. end-semester exam weightage for Practical courses?,60% Internal assessment and 40% End Semester Exam (Page 21),"According to the provided context, for Practical Courses, the internal assessment carries a weightage of 60% and the end semester exam carries a weightage of 40%. This information is explicitly stated on Page 21 of the document.","[21, 21, 21]",1.85,606.6,1,0
+"Baseline (chunk=350, standard)",Q9,Easy,"What is the Course Code for Applied AI in Semester V, and how many credits does it carry?","PC305, 4.5 Credits (Page 18 / Page 26)","Based on the provided context, there is no specific information about a Course Code for Applied AI in Semester V. The context does not mention Applied AI or any related course. The information provided is for a Professional Elective V (Course Code: XXNNN) in Semester VIII, which carries 3 credits (L: 3, T: 0, P: 0).","[15, 125, 20]",2.36,606.6,0,0
+"Baseline (chunk=350, standard)",Q10,Easy,How many total hours are allocated to SIP Module 2: Physical Health and Related Activities?,51 hours (Page 151),"Based on the provided context, SIP Module 2: Physical Health and Related Activities is allocated 51 hours. This information is explicitly stated on Page 151 of the given context.","[151, 152, 152]",1.58,606.7,1,0
+"Baseline (chunk=350, standard)",Q11,Hard,Compare the total weekly hours and total credits between Semester III and Semester VIII.,"Sem III: 31 weekly hours, 27.5 credits; Sem VIII: 9 weekly hours, 16 credits (Pages 25, 27)","To compare the total weekly hours and total credits between Semester III and Semester VIII, we need to extract the relevant information from the provided context.
+
+From the context, we have the following information:
+- For Semester III (3rd year, 4th semester): Total Credits = 3
+- For Semester VIII (3rd year, 8th semester): Total Credits = 7
+
+However, the context does not provide the total weekly hours for these semesters. We can only compare the total credits, which are 3 for Semester III and 7 for Semester VIII.
+
+Therefore, the total credits for Semester III is 3, and for Semester VIII, it is 7.","[11, 19, 19]",3.96,606.7,0,0
+"Baseline (chunk=350, standard)",Q12,Hard,"List the course codes for Project-I, Summer Internship-II, and Project-II.","EEC401, EEC403, EEC402 (Page 19 / Page 27)","The course codes for Project-I, Summer Internship-II, and Project-II are EEC401, EEC403, and EEC402 respectively.","[19, 27, 19]",14.58,606.9,1,0
+"Baseline (chunk=350, standard)",Q13,Hard,What is the difference in total credits between Program Core Courses (PC) and Professional Elective Courses (PE)?,"36 credits (54 credits for PC vs 18 credits for PE) (Pages 15, 18)","To find the difference in total credits between Program Core Courses (PC) and Professional Elective Courses (PE), we need to sum up the credits for each category and then subtract the total credits of PE from the total credits of PC.
+
+From the provided context, we have the following information:
+
+- Program Core Courses (PC) total credits: 54
+- Professional Elective Courses (PE) total credits: 18
+
+The difference in total credits between Program Core Courses and Professional Elective Courses is calculated as follows:
+
+54 (PC total credits) - 18 (PE total credits) = 36
+
+Therefore, the difference in total credits between Program Core Courses and Professional Elective Courses is 36.","[18, 18, 121]",3.67,607.0,1,0
+"Baseline (chunk=350, standard)",Q14,Hard,"In Semester VII, what subject options must a student choose from for Professional Elective III?","Computer Vision and Image Processing, NLP, or Speech Processing (Page 27 / Page 136)","According to the information provided in the context from page 18, a student in Semester VII must choose from the following subject options for Professional Elective III: XXNNN Professional Elective - III, XXNNN Professional Elective - IV, XXNNN Professional Elective - V, and XXNNN Professional Elective - VI.","[27, 18, 121]",1.8,607.0,0,0
+"Baseline (chunk=350, standard)",Q15,Hard,Which three Audit Courses (AU) are mandatory and how many credits do they contribute?,"AU101 Sports and Yoga, AU202 Environmental Science, AU301 Indian Constitution; 0 credits (Page 20)","The three mandatory Audit Courses (AU) are AU101 (Sports and Yoga), AU202 (Environmen), and the one not specified in the given context but implied to be part of the total as it is not listed separately. These courses contribute a total of 0 credits as indicated in the context.","[15, 26, 20]",1.69,607.0,1,0
+"Baseline (chunk=350, standard)",Q16,Hard,"Under the course level coding scheme, what do odd vs. even suffixes signify?","Odd numbers for odd-semester courses, even numbers for even-semester courses (Page 16)","Under the course level coding scheme, odd suffixes signify odd semester courses and even suffixes signify even semester courses. This can be inferred from the context provided on page 16 of the given text.","[16, 16, 60]",1.17,607.0,1,0
+"Baseline (chunk=350, standard)",Q17,Hard,How many industrial visits and expert lectures are mandatory per semester for each branch?,One industrial visit and at least one expert lecture per semester (Page 20),"Based on the provided context, there are two mandatory activities per semester for each branch: one industrial visit and at least one expert lecture. This information can be found in the following page:
+
+[Page 20]: E. Mandatory Visits/ Workshop/Expert Lectures: a. It is mandatory to arrange one industrial visit every semester for the students of each branch. b. It is mandatory to organize at least one expert lecture per semester for each branch by inviting resource persons from domain specific industry.","[20, 20, 15]",2.27,607.0,1,0
+"Baseline (chunk=350, standard)",Q18,Hard,Who is the NPTEL instructor and host institute for Basic Electric Circuits listed under ES101?,Prof. Ankush Sharma (IIT Kanpur) / Prof. Nagendra Krishnapura (IITM) (Page 42),"Based on the provided context, the NPTEL instructor for Basic Electric Circuits listed under ES101 is Prof. Ankush Sharma, and the host institute is IIT KANPUR. This information can be found on Page 42 of the given context.","[42, 42, 42]",1.39,607.0,1,0
+"Baseline (chunk=350, standard)",Q19,Hard,"In the Advanced Machine Learning elective, what two privacy-preserving techniques are included?",Differential privacy and federated learning (Page 156),"Based on the provided context, there are no specific mentions of privacy-preserving techniques in the Advanced Machine Learning elective. The context discusses topics such as transparency and security in machine learning models, fairness techniques in NLP and vision-based models, interpretability of deep learning models, and detection and defense against simple adversarial attacks. However, it does not mention any privacy-preserving techniques.","[142, 141, 141]",1.77,607.0,0,0
+"Baseline (chunk=350, standard)",Q20,Hard,What is the required faculty-to-student mentor ratio for UHV Faculty Mentors in the Student Induction Program?,1:20 (1 faculty per 20 students) (Page 168),The required faculty-to-student mentor ratio for UHV Faculty Mentors in the Student Induction Program is 1:20. This information can be found on Page 153 of the provided context.,"[154, 152, 153]",1.16,607.0,1,0
+"Baseline (chunk=350, standard)",Q21,Out-of-Scope,What is the annual tuition fee and hostel fee structure prescribed by AICTE for B.Tech in AI&DS?,Not found in the provided document.,"Based on the provided context, there is no information about the annual tuition fee and hostel fee structure prescribed by AICTE for B.Tech in AI&DS. The context only provides details about the curriculum structure and assessment for the UG Degree Course in Computer Science and Engineering (Artificial Intelligence and Data Science (AI&DS)).","[21, 152, 15]",1.63,607.0,1,0
+"Baseline (chunk=350, standard)",Q22,Out-of-Scope,What is the minimum JEE Main percentile cutoff required for admission into this B.Tech AI&DS course?,Not found in the provided document.,"Based on the provided context, there is no information regarding the minimum JEE Main percentile cutoff required for admission into the B.Tech AI&DS course. The context focuses on the AICTE Model Curriculum for UG Degree Course in Computer Science and Engineering (Artificial Intelligence and Data Science (AI&DS)), including details about the curriculum structure, credit distribution, and examination structure. Therefore, I cannot answer the question based on the given information.","[21, 17, 25]",2.05,607.0,1,0
+"Baseline (chunk=350, standard)",Q23,Out-of-Scope,Which private university in India had the highest placement package for B.Tech AI&DS graduates in 2025?,Not found in the provided document.,"Based on the provided context, there is no information about private universities in India having the highest placement package for B.Tech AI&DS graduates in 2025. The context only mentions the Model Curriculum for UG Degree Course in Computer Science and Engineering, the Director of IIT Hyderabad, and the All India Council for Technical Education. Therefore, it is not possible to answer the question based on the given information.","[9, 7, 1]",1.98,607.1,1,0
+"Baseline (chunk=350, standard)",Q24,Out-of-Scope,What is the exact stipend amount AICTE mandates companies to pay students during Summer Internship-II?,Not found in the provided document.,"Based on the provided context, there is no specific information about the exact stipend amount AICTE mandates companies to pay students during Summer Internship-II. The context only mentions guidelines for Summer Internship-I and Summer Internship-II, but does not provide details about stipend amounts.","[110, 5, 122]",1.67,607.1,0,1
+"Baseline (chunk=350, standard)",Q25,Out-of-Scope,How many GPU servers does AICTE require a college to buy for the Applied AI (PC305) lab?,Not found in the provided document.,"Based on the provided context, there is no information about the number of GPU servers AICTE requires a college to buy for the Applied AI (PC305) lab. The context does not mention anything about GPU servers or the lab setup for this course. It only provides details about the recommended hours for the course and other courses in the curriculum.","[152, 18, 17]",1.85,607.4,1,0
+"Improved (chunk=650, strict)",Q1,Easy,How many total cumulative credits are proposed for the four-year B.Tech/B.E. program in CSE (AI&DS)?,163 credits (Page 5 / Page 15),"According to [Page 15] of the provided context, the total number of credits proposed for the four-year B. Tech/B.E. in Computer Science and Engineering (Artificial Intelligence and Data Science (AIDS)) is 163.","[15, 15, 17]",3.64,766.9,1,0
+"Improved (chunk=650, strict)",Q2,Easy,Who was the Chairman of AICTE who wrote the Message for this model curriculum?,Prof. Anil D. Sahasrabudhe (Page 5),Not found in the provided document.,"[68, 148, 9]",0.73,737.1,0,0
+"Improved (chunk=650, strict)",Q3,Easy,Which two directors formed the Committee for Model Curriculum for AI&DS?,Prof. Rajat Moona (IIT Bhilai) and Prof. Uday B. Desai (IIT Hyderabad) (Page 9),"[Page 9] reveals that the Committee for Model Curriculum for Artificial Intelligence and Data Science (AI&DS) in the UG Degree Course in Computer Science and Engineering was formed by Prof. Rajat Moona, Director, IIT Bhilai, and Prof. Uday B. Desai, Director, IIT Hyderabad.","[9, 68, 3]",1.92,715.2,1,0
+"Improved (chunk=650, strict)",Q4,Easy,How many credits are assigned to 2 hours of Practical (P) per week?,1 Credit (Page 15),Not found in the provided document.,"[19, 15, 18]",0.62,715.2,0,0
+"Improved (chunk=650, strict)",Q5,Easy,What is the duration of the mandatory Student Induction Program (SIP) at the start of the first year?,Three weeks (Page 5 / Page 20),[Page 20] states that the Induction program for students to be offered right at the start of the first year has a Three-week duration.,"[20, 147, 149]",9.49,715.6,1,0
+"Improved (chunk=650, strict)",Q6,Easy,What are the Course Code and Credits for the Machine Learning course in Semester IV?,"PC208, 3 Credits (Page 18 / Page 26)",Not found in the provided document.,"[17, 17, 15]",1.06,715.6,0,0
+"Improved (chunk=650, strict)",Q7,Easy,"In the suggestive grading scale, what grade is assigned for a mark range of 91-100?",AA/A+ (Page 21),"According to the grading scale provided in the table on [Page 21], a mark range of 91-100 is assigned the grade AA/A+.","[72, 21, 16]",1.59,715.6,1,0
+"Improved (chunk=650, strict)",Q8,Easy,What is the internal vs. end-semester exam weightage for Practical courses?,60% Internal assessment and 40% End Semester Exam (Page 21),"For Practical Courses, the internal assessment weightage is 60% and the end semester exam weightage is 40%.","[21, 21, 72]",1.61,715.6,1,0
+"Improved (chunk=650, strict)",Q9,Easy,"What is the Course Code for Applied AI in Semester V, and how many credits does it carry?","PC305, 4.5 Credits (Page 18 / Page 26)",Not found in the provided document.,"[15, 20, 121]",1.0,715.6,0,0
+"Improved (chunk=650, strict)",Q10,Easy,How many total hours are allocated to SIP Module 2: Physical Health and Related Activities?,51 hours (Page 151),Not found in the provided document.,"[151, 152, 151]",0.98,713.6,0,0
+"Improved (chunk=650, strict)",Q11,Hard,Compare the total weekly hours and total credits between Semester III and Semester VIII.,"Sem III: 31 weekly hours, 27.5 credits; Sem VIII: 9 weekly hours, 16 credits (Pages 25, 27)","To compare the total weekly hours and total credits between Semester III and Semester VIII, we need to analyze the information provided in the given context.
+
+For Semester III:
+- From the provided data, we can see that the total credits for Semester III is 18.
+- The total weekly hours for Semester III are not explicitly stated, but we can infer that it includes 3 credits each for 6 courses (Professional Elective - I, Professional Elective - II, Professional Elective - III, Open Elective - I, Open Elective - II, and Open Elective - III). Therefore, the total weekly hours for Semester III would be 3 credits per course * 6 courses = 18 weekly hours.
+
+For Semester VIII:
+- The total credits for Semester VIII are also provided as 18.
+- The total weekly hours for Semester VIII are not explicitly stated, but we can infer that it includes 3 credits each for 5 courses (Professional Elective - IV, Professional Elective - V, Professional Elective - VI, Open Elective - IV, and Open Elective - V). Therefore, the total weekly hours for Semester VIII would be 3 credits per course * 5 courses = 15 weekly hours.
+
+Comparing the total weekly hours and total credits:
+- Total Credits: Both Semesters III and VIII have 18 total credits.
+- Total Weekly Hours: Semester III has 18 weekly hours, while Semester VIII has 15 weekly hours.
+
+Therefore, the comparison is as follows:
+- Total Credits: 18
+- Total Weekly Hours: Semester III: 18, Semester VIII: 15","[18, 19, 19]",8.27,713.6,0,0
+"Improved (chunk=650, strict)",Q12,Hard,"List the course codes for Project-I, Summer Internship-II, and Project-II.","EEC401, EEC403, EEC402 (Page 19 / Page 27)","The course codes for Project-I, Summer Internship-II, and Project-II are as follows:
+- Project-I: EEC401
+- Summer Internship-II: EEC403
+- Project-II: EEC402","[19, 122, 19]",1.39,713.7,1,0
+"Improved (chunk=650, strict)",Q13,Hard,What is the difference in total credits between Program Core Courses (PC) and Professional Elective Courses (PE)?,"36 credits (54 credits for PC vs 18 credits for PE) (Pages 15, 18)","To find the difference in total credits between Program Core Courses (PC) and Professional Elective Courses (PE), we need to sum up the credits for each category and then subtract.
+
+From the provided context:
+- For Program Core Courses (PC), the total credits are 55.
+- For Professional Elective Courses (PE), the total credits are 18.
+
+The difference in total credits is calculated as follows:
+[Page 17]: Total Credits for Program Core Courses (PC) = 55
+[Page 18]: Total Credits for Professional Elective Courses (PE) = 18
+
+Difference = Total Credits (PC) - Total Credits (PE)
+Difference = 55 - 18
+Difference = 37
+
+Therefore, the difference in total credits between Program Core Courses (PC) and Professional Elective Courses (PE) is 37.","[17, 18, 17]",4.14,713.7,1,0
+"Improved (chunk=650, strict)",Q14,Hard,"In Semester VII, what subject options must a student choose from for Professional Elective III?","Computer Vision and Image Processing, NLP, or Speech Processing (Page 27 / Page 136)","To answer the question about what subject options a student must choose from for Professional Elective III in Semester VII, we need to refer to the information provided in the context.
+
+From [Page 18] of the provided context, we can see that:
+- The Professional Elective – III is listed under Semester VII.
+- The course code for this elective is XXNNN.
+- The course title for this elective is ""Professional Elective – III"".
+- The course credits are 3.
+- The course is in the 4th year (Semester VII).
+
+However, the context does not provide specific details about the subject options or courses that can be chosen for this elective. Therefore, based on the information given, we can only state that the student must choose from the available Professional Elective – III course in Semester VII.
+
+Not found in the provided document.","[18, 19, 117]",2.6,713.8,0,0
+"Improved (chunk=650, strict)",Q15,Hard,Which three Audit Courses (AU) are mandatory and how many credits do they contribute?,"AU101 Sports and Yoga, AU202 Environmental Science, AU301 Indian Constitution; 0 credits (Page 20)","The mandatory Audit Courses (AU) are AU101, AU202, and AU301. They contribute a total of 0 credits. This information is directly stated in the [Page 20] context provided.","[15, 20, 18]",0.92,713.8,1,0
+"Improved (chunk=650, strict)",Q16,Hard,"Under the course level coding scheme, what do odd vs. even suffixes signify?","Odd numbers for odd-semester courses, even numbers for even-semester courses (Page 16)","Under the course level coding scheme described in the context, odd suffixes signify odd semester courses, and even suffixes signify even semester courses. This is evident from the statement on [Page 16]: ""Three-digit number (odd numbers are for the odd semester courses and even numbers are for even semester courses) used as suffix with the Course Code for identifying the level of the course.""","[16, 16, 60]",1.33,713.8,1,0
+"Improved (chunk=650, strict)",Q17,Hard,How many industrial visits and expert lectures are mandatory per semester for each branch?,One industrial visit and at least one expert lecture per semester (Page 20),"[Page 20] states that ""a. It is mandatory to arrange one industrial visit every semester for the students of each branch."" and ""c. It is mandatory to organize at least one expert lecture per semester for each branch by inviting resource persons from domain specific industry."" Therefore, the answer is that one industrial visit and one expert lecture are mandatory per semester for each branch.","[20, 15, 20]",1.24,713.8,1,0
+"Improved (chunk=650, strict)",Q18,Hard,Who is the NPTEL instructor and host institute for Basic Electric Circuits listed under ES101?,Prof. Ankush Sharma (IIT Kanpur) / Prof. Nagendra Krishnapura (IITM) (Page 42),"To answer the question about the NPTEL instructor and host institute for Basic Electric Circuits listed under ES101, we need to look at the information provided in the context.
+
+The context states:
+[Page 42]: S. No.  NPTEL Course Name  Instructor  Host Institute  1  BASIC ELECTRIC CIRCUITS  PROF.  ANKUSH  SHARMA  IIT KANPUR
+
+From this information, we can deduce that the NPTEL instructor for Basic Electric Circuits (ES101) is PROF. ANKUSH SHARMA and the host institute is IIT KANPUR.
+
+Therefore, the answer is:
+Instructor: PROF. ANKUSH SHARMA
+Host Institute: IIT KANPUR","[42, 42, 17]",2.47,713.8,1,0
+"Improved (chunk=650, strict)",Q19,Hard,"In the Advanced Machine Learning elective, what two privacy-preserving techniques are included?",Differential privacy and federated learning (Page 156),Not found in the provided document.,"[141, 141, 141]",0.29,713.8,0,0
+"Improved (chunk=650, strict)",Q20,Hard,What is the required faculty-to-student mentor ratio for UHV Faculty Mentors in the Student Induction Program?,1:20 (1 faculty per 20 students) (Page 168),Not found in the provided document.,"[152, 154, 154]",0.3,713.8,0,0
+"Improved (chunk=650, strict)",Q21,Out-of-Scope,What is the annual tuition fee and hostel fee structure prescribed by AICTE for B.Tech in AI&DS?,Not found in the provided document.,Not found in the provided document.,"[21, 15, 19]",0.27,713.9,1,0
+"Improved (chunk=650, strict)",Q22,Out-of-Scope,What is the minimum JEE Main percentile cutoff required for admission into this B.Tech AI&DS course?,Not found in the provided document.,Not found in the provided document.,"[21, 17, 15]",0.3,713.9,1,0
+"Improved (chunk=650, strict)",Q23,Out-of-Scope,Which private university in India had the highest placement package for B.Tech AI&DS graduates in 2025?,Not found in the provided document.,Not found in the provided document.,"[7, 1, 7]",0.25,714.1,1,0
+"Improved (chunk=650, strict)",Q24,Out-of-Scope,What is the exact stipend amount AICTE mandates companies to pay students during Summer Internship-II?,Not found in the provided document.,Not found in the provided document.,"[110, 122, 26]",0.29,714.1,1,0
+"Improved (chunk=650, strict)",Q25,Out-of-Scope,How many GPU servers does AICTE require a college to buy for the Applied AI (PC305) lab?,Not found in the provided document.,Not found in the provided document.,"[17, 27, 19]",0.38,714.3,1,0
