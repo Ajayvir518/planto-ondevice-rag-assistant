@@ -14,8 +14,8 @@ Quick Start (Run Locally in Under 10 Minutes)
 
 bash
 ollama pull qwen2.5:3b
-git clone <YOUR_GITHUB_REPO_URL>
-cd planto-ondevice-assistant
+git clone https://github.com/Ajayvir518/planto-ondevice-rag-assistant
+cd planto-ondevice-rag-assistant
 pip install -r requirements.txt
 Use code with caution.
 
